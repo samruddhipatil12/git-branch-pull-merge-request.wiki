@@ -61,6 +61,10 @@
         
         ex: git add .
             git commit -m "Merge changes from <source_branch> into <target_branch>"
+
 1. Push the Merged Code :
         Finally, if you want to share the merged changes with others, push the changes to the remote repository.
+
+        ex: git push origin <target_branch>
+
       
